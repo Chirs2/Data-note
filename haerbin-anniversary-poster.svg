@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1080" height="1440" viewBox="0 0 1080 1440" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b0f12"/>
+      <stop offset="55%" stop-color="#3a171a"/>
+      <stop offset="100%" stop-color="#12090b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#d9a441" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#d9a441" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1080" height="1440" fill="url(#bg)"/>
+  <rect width="1080" height="1440" fill="url(#glow)"/>
+
+  <!-- Bokeh lights -->
+  <g opacity="0.18" filter="url(#softBlur)">
+    <circle cx="180" cy="260" r="70" fill="#d9a441"/>
+    <circle cx="900" cy="240" r="90" fill="#7a1b1b"/>
+    <circle cx="860" cy="520" r="60" fill="#d9a441"/>
+    <circle cx="220" cy="620" r="80" fill="#7a1b1b"/>
+    <circle cx="520" cy="980" r="120" fill="#d9a441"/>
+    <circle cx="860" cy="1120" r="90" fill="#7a1b1b"/>
+  </g>
+
+  <!-- Heart glow -->
+  <path d="M540 640 C540 585 460 565 420 615 C380 665 395 750 540 840 C685 750 700 665 660 615 C620 565 540 585 540 640 Z"
+        fill="#d9a441" opacity="0.18"/>
+
+  <!-- Top label -->
+  <text x="540" y="170" text-anchor="middle"
+        font-family="Noto Serif SC, Songti SC, serif"
+        font-size="32" letter-spacing="2" fill="#f4e6c1" opacity="0.9">
+    &#x54c8;&#x5c14;&#x6ee8; &#xb7; &#x4e2d;&#x592e;&#x5927;&#x8857; LED&#x5927;&#x5c4f;
+  </text>
+
+  <!-- Main title -->
+  <text x="540" y="360" text-anchor="middle"
+        font-family="Noto Serif SC, Songti SC, serif"
+        font-size="92" fill="#f7e7c3">
+    &#x7eaa;&#x5ff5;&#x65e5;&#x544a;&#x767d;&#x4e0a;&#x5927;&#x5c4f;
+  </text>
+
+  <!-- Subtitle -->
+  <text x="540" y="450" text-anchor="middle"
+        font-family="Noto Serif SC, Songti SC, serif"
+        font-size="38" fill="#f4e6c1" opacity="0.9">
+    &#x628a;&#x201c;&#x6211;&#x7231;&#x4f60;&#x201d;&#x5199;&#x8fdb;&#x8fd9;&#x6761;&#x8857;&#x7684;&#x706f;&#x5149;&#x91cc;
+  </text>
+
+  <!-- Selling points -->
+  <text x="540" y="660" text-anchor="middle"
+        font-family="Noto Sans SC, PingFang SC, sans-serif"
+        font-size="34" fill="#f4e6c1">
+    &#x6587;&#x6848; / &#x59d3;&#x540d; / &#x65e5;&#x671f;&#x53ef;&#x5b9a;&#x5236;
+  </text>
+  <text x="540" y="720" text-anchor="middle"
+        font-family="Noto Sans SC, PingFang SC, sans-serif"
+        font-size="34" fill="#f4e6c1">
+    &#x9002;&#x5408;&#x5468;&#x5e74; / &#x6c42;&#x5a5a; / &#x751f;&#x65e5;
+  </text>
+  <text x="540" y="780" text-anchor="middle"
+        font-family="Noto Sans SC, PingFang SC, sans-serif"
+        font-size="34" fill="#f4e6c1">
+    &#x73b0;&#x573a;&#x6253;&#x5361;&#xff0c;&#x8d85;&#x51fa;&#x7247;
+  </text>
+
+  <!-- Bottom note -->
+  <text x="540" y="1280" text-anchor="middle"
+        font-family="Noto Sans SC, PingFang SC, sans-serif"
+        font-size="26" fill="#cdbb9a" opacity="0.75">
+    &#x7d20;&#x6750;&#x5408;&#x89c4;&#x5ba1;&#x6838; | &#x9700;&#x63d0;&#x524d;&#x9884;&#x7ea6;
+  </text>
+</svg>
